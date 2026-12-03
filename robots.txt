@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://odamado.github.io/barmegly/sitemap.xml
